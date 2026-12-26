@@ -9,14 +9,12 @@ class Plan extends Model
 {
     protected $table = 'sub_plans';
 
+    // Chỉ các trường người dùng được phép nhập mới nằm trong fillable.
+    // status, active_version_id, revision và created_by do server quản lý.
     protected $fillable = [
         'code',
         'name',
         'description',
-        'status',
-        'active_version_id',
-        'revision',
-        'created_by',
     ];
 
     protected function casts(): array
